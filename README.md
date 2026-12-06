@@ -1,7 +1,3 @@
-@@ -1,259 +1,510 @@
-# Hi 👋, I'm **Aakash Verma** 🇮🇳
-
-## 🚀 Software Engineer, Technical Consultant & Thought Leader
 <!--
   skyv26 / profile README — dark neon glass system
   Artwork lives in ./assets and is regenerated with:  python3 assets/build_svgs.py .
@@ -72,7 +68,6 @@ My path runs from **Electronics & Communication Engineering** and embedded hardw
 <img src="./assets/sections/section-01.svg" width="100%" alt="01 — Deployed Products">
 
 <div align="center">
-  <img src="./aakash_cover.png" width="100%" />
 
 | | Product | Domain | Live |
 | :-: | :-- | :-- | :-- |
@@ -84,31 +79,21 @@ My path runs from **Electronics & Communication Engineering** and embedded hardw
 
 </div>
 
-<h3 align="center">
-AI Systems Engineer • Agentic AI Architect • Full-Stack Strategist • Tech Columnist • Product-Focused Consultant
-</h3>
 <br>
 
----
 <!-- ─────────────── 01 EDQIO ─────────────── -->
 
-# 🧠 Executive Profile & Engineering Philosophy
 <a name="edqio"></a>
 <a href="https://edqio.com"><img src="./assets/projects/edqio.svg" width="100%" alt="01 — Edqio: school operating system for campuses and multi-school groups across East Africa. Live at edqio.com"></a>
 
-I am a **Software Engineer and Technical Consultant** focused on architecting **AI-driven, scalable, production-grade systems**.
 **Edqio** brings admissions, timetables, attendance, fees, report cards and school-bus operations into one system for single campuses and multi-school groups, built around how East African schools run. A Daad Consulting product, developed with Purple Ocean FZE. **My role:** Forward Deployed Engineer — lead, senior engineering and architecture.
 
-I treat software as a craft — engineered with clarity, resilience, and long-term maintainability.
 <details>
 <summary><b>Case study</b> · role-based school operations</summary>
 <br>
 
-> **"Expectations lead to disappointments."**  
-> My Life's Philosophy
 **The problem.** Schools run on registers, spreadsheets, fee books and phone calls. Each role needs a different slice of the same data, and money and grades need controls, not trust.
 
-My work centers around the shift from passive AI tools to **Agentic Systems** — intelligent architectures that reason, plan, and act autonomously while remaining transparent, secure, and controllable.
 <table>
   <tr>
     <th align="left" width="33%"><sub>ACADEMICS</sub></th>
@@ -122,29 +107,13 @@ My work centers around the shift from passive AI tools to **Agentic Systems** �
   </tr>
 </table>
 
----
 **What makes it technically interesting**
 
-# 🏆 Professional Impact & Leadership
 - **Authorisation is a product feature.** Six roles — principal, teacher, parent, student, finance officer, admission officer — each see only their own work; permissions are checked on every request and configurable per school.
 - **Maker–checker finance.** The requester of a fee change can never approve it, and every approval lands in an exportable audit trail.
 - **Integrity beyond the app.** QR-verifiable report cards let third parties check a document without an account.
 - **Real-time operations** — live bus location for parents next to classic records management.
 
-<div align="center">
-  <table>
-    <tr>
-      <td>
-        <img src="./profile.png" width="300px" alt="Frontend Mentor Profile" /><br/>
-        <sub><strong>Frontend Mentor Performance</strong></sub>
-      </td>
-      <td>
-        <img src="./progress-report.png" width="300px" alt="Learning Progress" /><br/>
-        <sub><strong>Continuous Learning Velocity</strong></sub>
-      </td>
-    </tr>
-  </table>
-</div>
 ```mermaid
 flowchart LR
     R["Six roles"] --> P{"Per-request<br/>permission check"}
@@ -156,57 +125,27 @@ flowchart LR
     A --> Q["QR-verified<br/>report cards"]
 ```
 
-| Category                | Measurable Impact                        |
-| ----------------------- | ---------------------------------------- |
-| 🌍 Global Collaboration | 100+ Developers Across Continents        |
-| 🏆 Mentorship           | Top 40 Global Mentor                     |
-| 🔍 Code Reviews         | **1000+** Professional Projects Reviewed |
-| 🌱 Human Impact         | Helped 100+ Engineers Level Up           |
-| 🚀 Production Systems   | 50+ Web Applications                     |
-| ⚡ Embedded Solutions   | 10+ IoT & Hardware Systems               |
-| 🗽 Open Source          | 5000+ Contributions                      |
 <sub>Drawn from publicly documented behaviour — not an internal architecture diagram. Stack observed on the live site: Next.js.</sub>
 
----
 <!-- CONFIRM: modules you led; backend, database and hosting stack. -->
 
-# 🛠 Technical Spectrum
 </details>
 
-## 🤖 AI, Agentic Systems & Data Intelligence
 <br>
 
-<img src="https://skillicons.dev/icons?i=python,openai,redis,postgres,mongodb" />
 <!-- ─────────────── 02 REDWAN ─────────────── -->
 
-- Agentic AI Workflows (Multi-step reasoning agents)
-- Tool-use & Function Calling systems
-- RAG Architecture & Retrieval Optimization
-- Embedding Pipelines & Semantic Search
-- Vector DBs (Pinecone, Weaviate, pgvector)
-- OpenClaw experimentation & agent frameworks
-- Hybrid LLM deployment (Local via Ollama + Cloud APIs)
 <a name="redwan-hydrogeology"></a>
 <a href="https://www.redwantcc.com"><img src="./assets/projects/redwan-hydrogeology.svg" width="100%" alt="02 — Redwan HydroGeology: digital platform of an Ethiopian water-resources consultancy with 3D terrain, project atlas and client portal. Live at redwantcc.com"></a>
 
----
 **Redwan HydroGeology Solutions** is a water-resources consultancy based in Addis Ababa with a branch in Jigjiga. Its platform turns a technical practice — groundwater investigation, feasibility studies, design and construction supervision — into something clients can explore: interactive terrain, a project atlas and a secure client portal. **My role:** Forward Deployed Engineer — lead, senior engineering and architecture.
 
-## 🏗 Backend & Distributed Systems
 <details>
 <summary><b>Case study</b> · scientific visualisation for a water-resources practice</summary>
 <br>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,rails,django,graphql,apollo,postman" />
 **Audience.** Federal and regional government bodies, city administrations, universities, international organisations and private clients.
 
-- RESTful Microservices
-- Event-driven architecture
-- Service-layer abstraction
-- Secure Authentication (RBAC, JWT)
-- API Hardening & Rate Limiting
-- Modular backend scaling strategies
-- Database indexing & query optimization
 | Capability | What it does |
 | :-- | :-- |
 | **Interactive 3D terrain map** | Elevation from SRTM, boundaries from geoBoundaries and Natural Earth; auto-orbit and hover elevation readouts |
@@ -217,47 +156,27 @@ flowchart LR
 | **Client portal** | Separate secure portal for reports, documents and progress updates |
 | **Enquiry builder** | Collects organisation, location and services, then prepares a ready-to-send email |
 
----
 **What makes it technically interesting.** Real geospatial data in the browser, 3D scientific diagrams that a non-specialist can rotate, and a domain vocabulary — strata, aquifers, pump tests, water balance — presented without dumbing it down.
 
-## 🌐 Frontend Engineering & UX Systems
 <sub>Stack observed on the live site: Next.js. Data sources: SRTM, geoBoundaries, Natural Earth.</sub>
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,sass,bootstrap,vite,webpack" />
 <!-- CONFIRM: 3D/map library, portal stack, hosting, and your scope. -->
 
-- SSR / ISR / Edge Optimization
-- State Architecture Design
-- PWA Implementation
-- Bundle Optimization & Code Splitting
-- Performance Profiling
-- Component-driven UI systems
-- Design-to-production pipelines
 </details>
 
----
 <br>
 
-## ⚙️ IoT & Critical Engineering Systems
 <!-- ─────────────── 03 SMILE ─────────────── -->
 
-<img src="https://skillicons.dev/icons?i=c,cpp,arduino,raspberrypi" />
 <a name="smile-medical-hospital"></a>
 <a href="https://www.smiledmi-sl.com"><img src="./assets/projects/smile-hospital.svg" width="100%" alt="03 — Smile Medical Hospital: web platform for a registered hospital in Freetown, Sierra Leone. Live at smiledmi-sl.com"></a>
 
-- Embedded C/C++ Firmware
-- Sensor-to-Cloud Pipelines
-- Real-time Monitoring Systems
-- Hardware-to-API Integration
-- Low-level optimization & memory control
 **Smile Medical Hospital** is a registered hospital in Freetown, Sierra Leone. Its platform brings medical and dental services, a diagnostic laboratory, health and motor insurance, outreach and patient enquiries together on one site. **My role:** Forward Deployed Engineer — lead, senior engineering and architecture.
 
----
 <details>
 <summary><b>Case study</b> · one front door for a multi-service institution</summary>
 <br>
 
-## ☁ DevOps, Infrastructure & Scaling
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -277,66 +196,27 @@ flowchart LR
   </tr>
 </table>
 
-<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,vercel,netlify,railway" />
 Emergency contact and hours come first; every path then ends in a booking or enquiry action. Patients, families, insurance customers and charity partners each get their own route.
 
-- Dockerized microservices
-- CI/CD automation pipelines
-- AWS deployments & cost optimization
-- Hybrid model serving
-- Environment isolation & container orchestration
-- Production monitoring strategies
 <sub>Stack observed on the live site: Next.js · Vercel · Cloudinary · Cloudflare Turnstile.</sub>
 
----
 <!-- CONFIRM: what sits behind sign-in / registration / booking, and your scope. -->
 
-# 🎖 Frontend Mentor Achievements
 </details>
 
-<div align="left">
-  <img src="./motm-1.webp" width="80" />
-  <img src="./motw-1.webp" width="80" />
-  <img src="./motw-2.webp" width="80" />
-  <img src="./motw-3.webp" width="80" />
-</div>
 <br>
 
----
 <!-- ─────────────── 04 HOROVISTA ─────────────── -->
 
-# 🏗 System Architecture Blueprint (AI SaaS Reference)
 <a name="horovista"></a>
 <a href="https://horovista.com"><img src="./assets/projects/horovista.svg" width="100%" alt="04 — Horovista: personalised Vedic astrology that turns a birth chart into a 14-chapter digital book. Live at horovista.com"></a>
 
-```mermaid
-flowchart TD
-    A["Client Layer<br/>React | Next.js | Stimulus"]
-    B["API Gateway<br/>Node.js | Rails 8"]
-    C["Authentication & Security<br/>RBAC | JWT | Rate Limiting"]
-    D["Service & Business Logic Layer"]
-    E["Agent / LLM Orchestration"]
-    F["Vector Store<br/>Embeddings & Retrieval"]
-    G["Primary Database<br/>PostgreSQL | MongoDB"]
-    H["Redis Cache Layer"]
-    I["Containerized Cloud Deployment<br/>Docker | AWS | Vercel"]
-
-    A --> B
-    B --> C
-    C --> D
-    D --> E
-    E --> F
-    F --> G
-    G --> H
-    H --> I
 **My own product and business.** Horovista turns a birth date, time and place into a personalised North Indian Vedic astrology **book** — read online or as a PDF, in English or Hindi. I designed, built and run it, and as a part-time astrologer I review the readings myself.
 
-```
 <details>
 <summary><b>Case study</b> · from birth data to a personal book</summary>
 <br>
 
----
 <table>
   <tr>
     <td width="36%" valign="top"><sub><b>THE BOOK</b></sub><br>14 chapters<br>Dasha life timeline<br>Lal Kitab reading &amp; remedies<br>Gemstone guidance<br>3D page-turn reader<br>Standard + 8 designed editions</td>
@@ -345,78 +225,50 @@ flowchart TD
   </tr>
 </table>
 
-# 📈 Advanced Productivity Insights
 - **Deterministic domain computation** — charts, Dasha periods, Panchang and matching must be reproducible from date, time and location.
 - **Personalised content at scale** — every reading assembles into a two-language, 14-chapter book with a page-turn reader and PDF export.
 - **Responsible scope** — no predictions of death or lifespan; no medical, legal or investment instructions.
 - **Ask-your-book** — readers can ask their book questions. <!-- CONFIRM: AI-assisted? If yes, describe the approach. -->
 
-<div align="center">
 <sub>Stack observed on the live site: Next.js · Cloudflare Turnstile · first-party analytics + Google Analytics with consent.</sub>
 
-<!-- Enhanced GitHub Stats -->
-<img src="https://github-readme-stats.vercel.app/api?username=skyv26&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&show=prs_merged,prs_merged_percentage,reviews" width="48%" />
 </details>
 
-<!-- Donut Language Chart -->
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=skyv26&layout=donut&theme=tokyonight&hide_border=true&langs_count=10" width="48%" />
 <br>
 
-<br/><br/>
 <!-- ─────────────── 05 GENUINE ─────────────── -->
 
-<!-- Contribution Streak -->
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=skyv26&theme=tokyonight&hide_border=true" width="97%" />
 <a name="genuine-consultancy-services"></a>
 <a href="https://genuineconsultancyservices.com"><img src="./assets/projects/genuine-consultancy.svg" width="100%" alt="05 — Genuine Consultancy Services: client-facing business website. Live at genuineconsultancyservices.com"></a>
 
-<br/><br/>
 **Genuine Consultancy Services** — a deployed, client-facing business website that takes a visitor from positioning to services to enquiry. **My role:** Forward Deployed Engineer.
 
-<!-- Contribution Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=skyv26&theme=tokyo-night&area=true&hide_border=true" width="100%" />
 <!-- CONFIRM: services, page structure, contact workflow and stack — the site blocks automated readers, so none of this was verified. -->
 
-<br/><br/>
 <br>
 
-<!-- Contribution Snake -->
-<img src="https://raw.githubusercontent.com/skyv26/skyv26/output/github-contribution-grid-snake.svg" width="100%" />
 <!-- ═══════════════════════════════ 02 ═══════════════════════════════ -->
 
-</div>
 <a name="product-explorations"></a>
 <img src="./assets/sections/section-02.svg" width="100%" alt="02 — Product Explorations">
 
----
 <img src="./assets/projects/ai-systems.svg" width="100%" alt="R&D — AI Assistants & Agents: LLM integration, RAG, tool calling, multi-step workflows, intelligent reporting, local and cloud models">
 
-# ✍️ Writing & Thought Leadership
 Ongoing R&D — not a released product. LLM integration · RAG and embedding pipelines · tool calling · multi-step agent workflows · contextual assistants · intelligent reporting · local (Ollama) and cloud model experimentation.
 
-_Exploring the intersection of human philosophy and engineering systems._
 <br>
 
-| Article                                                                                                                               | Central Theme                            |
-| ------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------- |
-| [**The Clockmaker’s Dilemma**](https://skybrel.medium.com/the-clockmakers-dilemma-a-story-about-humans-in-the-age-of-ai-6133366a73fa) | Preserving humanity in automated systems |
-| [**Friend or Foe?**](https://skybrel.medium.com/friend-or-foe-the-invisible-game-of-technology-c06987e6c2ac)                          | The hidden influence of technology       |
-| [**The Happy Developer**](https://skybrel.medium.com/how-to-be-the-happiest-software-developer-bcae8a663ca6)                          | Sustainable engineering fulfillment      |
 <!-- ═══════════════════════════════ 03 ═══════════════════════════════ -->
 
-👉 **[Explore Full Medium Archive](https://skybrel.medium.com/)**
 <a name="engineering-in-practice"></a>
 <img src="./assets/sections/section-03.svg" width="100%" alt="03 — Engineering in Practice">
 
----
 <img src="./assets/matrix.svg" width="100%" alt="Capability by product evidence matrix: verified on the live product, stated pending verification, or R&D">
 
-# 🤝 Consulting Philosophy
 <details>
 <summary><b>Application Engineering</b> — frontend, backend, APIs, data, authentication</summary>
 <br>
 
-As a consultant, I focus on:
 | Capability | Evidence |
 | :-- | :-- |
 | Role-based access, per-request authorisation | Edqio — six roles, every request checked |
@@ -424,34 +276,24 @@ As a consultant, I focus on:
 | Multi-language product | Horovista — English and Hindi |
 | Production web frontends | Edqio · Redwan · Smile · Horovista |
 
-- Understanding business context before writing code
-- Building scalable systems instead of short-term hacks
-- Prioritizing long-term maintainability
-- Designing AI responsibly
-- Teaching while building
 </details>
 
-I don’t just deliver software — I deliver clarity, structure, and direction.
 <details>
 <summary><b>Fintech & Financial Applications</b> — payments, financial workflows, controls</summary>
 <br>
 
----
 | Capability | Evidence |
 | :-- | :-- |
 | Invoicing, payments, receipts, balances | Edqio — fee management |
 | Maker–checker approvals, audit trail | Edqio — principal sign-off, separation of duties |
 | Paid products and checkout | Horovista — paid reports, discount codes |
 
-# 🎵 Music & Creative Work
 </details>
 
-_Beyond engineering, I create music as **skybrel** — finding emotion in silence, meaning in chaos, and stories in moments most people miss. Inspired by late-night thoughts, cinematic visuals, and reflective feelings._
 <details>
 <summary><b>Education & Institutional Software</b> — administration and organisational workflows</summary>
 <br>
 
-> **Latest Release:** 🎧 **"3 AM"** (2026)
 | Capability | Evidence |
 | :-- | :-- |
 | School administration end to end | Edqio |
@@ -459,57 +301,30 @@ _Beyond engineering, I create music as **skybrel** — finding emotion in silenc
 | Institutional platforms | Smile Medical Hospital · Redwan HydroGeology |
 | Business web presence | Genuine Consultancy Services |
 
-<div align="left">
-  <a href="https://open.spotify.com/artist/2dGQpFvIvy3tANrmozUd1n"><img src="https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white"/></a>
-  <a href="https://www.youtube.com/@skybrel"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
-  <a href="https://push.fm/fl/bhyf4zmq"><img src="https://img.shields.io/badge/Listen_Everywhere-Amazon_Music_•_Apple_•_More-FF9900?style=for-the-badge&logo=amazonmusic&logoColor=white"/></a>
-  <a href="https://merch-studio.musixmatch.com/product/3504d0f9-0867-4acd-904a-9be5acd2c36c?source=embed"><img src="https://img.shields.io/badge/Shop_Merch-Musixmatch_Studio-1A1A1A?style=for-the-badge&logo=musixmatch&logoColor=white"/></a>
-  <a href="https://ko-fi.com/skybrel"><img src="https://img.shields.io/badge/Support_on_Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white"/></a>
-</div>
 </details>
 
-<br/>
 <details>
 <summary><b>Scientific & Specialised Applications</b> — domain-specific software</summary>
 <br>
 
-| Platform | Profile |
-| -------- | ------- |
-| 🎧 Spotify | [skybrel](https://open.spotify.com/artist/2dGQpFvIvy3tANrmozUd1n) |
-| ▶️ YouTube | [@skybrel](https://www.youtube.com/@skybrel) |
-| 🛒 PUSH.me | [Platform Link](https://push.fm/fl/bhyf4zmq) |
-| 🛍️ Merch | [Shop on Musixmatch Studio](https://merch-studio.musixmatch.com/product/3504d0f9-0867-4acd-904a-9be5acd2c36c?source=embed) |
-| ☕ Support Me | [Click Here](https://ko-fi.com/skybrel) |
 | Capability | Evidence |
 | :-- | :-- |
 | Geospatial & terrain visualisation | Redwan — 3D terrain from SRTM, elevation profiles, project map |
 | Scientific diagrams | Redwan — groundwater cross-section and rotatable block model |
 | Deterministic domain calculations | Horovista — charts, Dasha timelines, Panchang, matching |
 
-# 📫 Connect & Network
 </details>
 
-<div align="left">
-  <a href="https://skybrel.medium.com/"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/skyv2022/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://twitter.com/devaakashv"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
-  <a href="https://www.frontendmentor.io/profile/skyv26"><img src="https://img.shields.io/badge/Frontend_Mentor-Top%2040-3F54A3?style=for-the-badge&logo=frontendmentor&logoColor=white"/></a>
-  <a href="mailto:dev.aakashv@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</div>
 <details>
 <summary><b>AI & Intelligent Systems</b> — LLMs, RAG, assistants, tool calling</summary>
 <br>
 
-<br/>
 | Capability | Evidence |
 | :-- | :-- |
 | Q&amp;A over personal content | Horovista — ask-your-book (approach to be documented) |
 | RAG, tool calling, agents, reporting | AI R&amp;D lab |
 | Local and cloud model serving | Ollama and cloud API experiments |
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=skyv26&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS"/>
-</div>
 </details>
 
 <details>
