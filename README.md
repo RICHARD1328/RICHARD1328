@@ -1,50 +1,62 @@
-<h1 align="center">Hi, I'm Richard Ruban Kumar R 👋</h1>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:22d3ee,100:818cf8&text=Richard%20Ruban%20Kumar%20R&fontColor=ffffff&fontSize=40&fontAlignY=36&desc=Full-Stack%20%C2%B7%20Blockchain%20%C2%B7%20AI%20Developer&descSize=18&descAlignY=58&animation=fadeIn" />
 
-<p align="center">
-  <b>Full-Stack Developer · Blockchain Developer · AI Developer · UI Designer</b><br>
-  Computer Science student at Chennai Institute of Technology (2024–2028)
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://your-portfolio-link.com"><img src="https://img.shields.io/badge/Portfolio-22d3ee?style=for-the-badge&logo=vercel&logoColor=black"></a>
-  <a href="https://linkedin.com/in/richard-parker"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:richardparker1328@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=22D3EE&center=true&vCenter=true&width=600&lines=Building+at+the+intersection+of+Web%2C+Blockchain+%26+AI;CSE+Student+%40+Chennai+Institute+of+Technology;Hackathon+Runner-Up+%7C+Cybersecurity+Challenge+Winner;Open+to+internships+and+full-time+roles" />
 
----
+<br><br>
 
-### 🚀 About Me
-I build practical applications at the intersection of **web, blockchain and AI**. I enjoy turning real-world problems into working software, and I sharpen my skills through projects, internships and competitive programming.
+<a href="https://your-portfolio-link.com"><img src="https://img.shields.io/badge/Portfolio-0d1424?style=for-the-badge&logo=vercel&logoColor=22d3ee" /></a>
+<a href="https://linkedin.com/in/richard-parker"><img src="https://img.shields.io/badge/LinkedIn-0d1424?style=for-the-badge&logo=linkedin&logoColor=22d3ee" /></a>
+<a href="mailto:richardparker1328@gmail.com"><img src="https://img.shields.io/badge/Email-0d1424?style=for-the-badge&logo=gmail&logoColor=22d3ee" /></a>
 
-🟢 Open to internships and full-time opportunities
+</div>
 
-### 🔨 Featured Projects
-| Project | What it does |
-|---|---|
-| **Blockchain P2P Solar Energy Trading** | Decentralized platform for secure, transparent energy trading with smart metering integration |
-| **AI Communication Development System** | LLM-powered chat, multilingual translation, voice, WebRTC video and AI avatars (Gemini API, RAG) |
-| **Industrial Data Integration System** | Unifies data from legacy ERPs, PDFs and logs into standard formats for producers and regulators |
+<br>
 
-### 🛠️ Tech Stack
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+## 👨‍💻 About
 
-### 🏆 Highlights
-- 🥈 Runner-Up, Axis Hackathon Kanpur (150+ teams), Dec 2025
-- 🥇 1st Place, TLN Cybersecurity Challenge 2026
-- 💻 LeetCode max rating **1575** · 300+ problems solved
-- 🎖️ NCC Cadet (2024–2028)
+I build practical applications at the intersection of **full-stack web, blockchain and AI**. I like turning real-world problems into working software, and I keep sharpening my skills through projects, internships and competitive programming.
 
-### 📊 GitHub Stats
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=RICHARD1328&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RICHARD1328&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+> 🟢 **Open to internships and full-time opportunities**
+
+<br>
+
+## 🚀 Featured Projects
+
+| | Project | Stack |
+|---|---|---|
+| ⚡ | **Blockchain P2P Solar Energy Trading Platform**<br>Secure, transparent energy trading with smart metering | `Blockchain` `Full-Stack` |
+| 🤖 | **AI Communication Development System**<br>LLM chat, translation, voice, WebRTC video, AI avatars | `Gemini API` `RAG` `WebRTC` |
+| 🏭 | **Industrial Data Integration System**<br>Unifies ERP, PDF and log data for producers and regulators | `REST APIs` `Data Integration` |
+
+<br>
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=py,java,js,react,nodejs,flask,mongodb,tailwind,vite,git,aws,figma&theme=dark" />
+
+</div>
+
+<br>
+
+## 🏆 Highlights
+
+| 🥈 Runner-Up | 🥇 1st Place | 💻 LeetCode | 🎖️ NCC |
+|:---:|:---:|:---:|:---:|
+| Axis Hackathon, Kanpur<br>150+ teams | TLN Cybersecurity<br>Challenge 2026 | Max rating **1575**<br>300+ solved | Cadet<br>2024-2028 |
+
+<br>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=RICHARD1328&show_icons=true&hide_border=true&bg_color=0d1424&title_color=22d3ee&text_color=cbd5e1&icon_color=818cf8" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RICHARD1328&layout=compact&hide_border=true&bg_color=0d1424&title_color=22d3ee&text_color=cbd5e1" />
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:818cf8,100:22d3ee&section=footer" />
